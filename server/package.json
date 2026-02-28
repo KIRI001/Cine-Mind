@@ -1,0 +1,14 @@
+{
+  "name": "cinemind-server",
+  "version": "1.0.0",
+  "description": "CineMind Backend API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
